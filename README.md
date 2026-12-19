@@ -1,6 +1,6 @@
-
+<div align="center">
 # Hi, I'm Snehal Tanpure! 👋
-
+</div>
 <div align="center">
 
 <img src="banner.png" width="75%" alt="Snehal Developer Banner"/>
@@ -30,7 +30,7 @@
 | [Java Calculator](https://github.com/SnehalTanpure7/java-calculator) | Java | Basic arithmetic calculator |
 | [DigitalLedger](https://github.com/SnehalTanpure7/digital-ledger) | Python, Flask, SQLite | Digital ledger management |
 
-
+---
 
 ## 🌐 Connect With Me
 

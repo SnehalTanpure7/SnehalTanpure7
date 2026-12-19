@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="banner.png" width="100%" alt="Snehal Developer Banner"/>
+<img src="banner.png" width="75%" alt="Snehal Developer Banner"/>
 
 </div>
 

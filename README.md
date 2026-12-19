@@ -30,21 +30,9 @@
 | [Java Calculator](https://github.com/SnehalTanpure7/java-calculator) | Java | Basic arithmetic calculator |
 | [DigitalLedger](https://github.com/SnehalTanpure7/digital-ledger) | Python, Flask, SQLite | Digital ledger management |
 
----
 
-## 🌱 Currently Learning
-
-- Full Stack Web Development
-- Python Backend Development
-- JavaScript
-- Artificial Intelligence & Generative AI
-- Problem Solving
-
----
 
 ## 🌐 Connect With Me
-
-<div align="center">
 
 <a href="https://github.com/SnehalTanpure7">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -64,4 +52,4 @@
 
 *Thank you for visiting my GitHub profile!*
 
-</div>
+

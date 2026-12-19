@@ -1,7 +1,9 @@
+
 <div align="center">
+
 # Hi, I'm Snehal Tanpure! 👋
-</div>
-<div align="center">
+
+---
 
 <img src="banner.png" width="75%" alt="Snehal Developer Banner"/>
 
@@ -33,6 +35,10 @@
 ---
 
 ## 🌐 Connect With Me
+
+- **GitHub:** [github.com/SnehalTanpure7](https://github.com/SnehalTanpure7)
+- **LinkedIn:** [linkedin.com/in/snehal-tanpure-41752a390](https://www.linkedin.com/in/snehal-tanpure-41752a390)
+- **Twitter:** [x.com/SnehalTanpure7](https://x.com/SnehalTanpure7)
 
 <a href="https://github.com/SnehalTanpure7">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />

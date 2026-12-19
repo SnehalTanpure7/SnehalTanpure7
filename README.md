@@ -5,7 +5,7 @@
 
 \<div align="center">
 
-\<img src="banner.png" width="100%" alt="Snehal Developer Banner"/>
+\<img src="C:\Users\tanpu\Downloads\banner.png.png" width="100%" alt="Snehal Developer Banner"/>
 
 \</div>
 

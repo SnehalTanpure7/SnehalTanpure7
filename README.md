@@ -43,7 +43,7 @@
 ### 🌿 Dream • Develop • Innovate • Inspire
 
 #### Thank you for visiting my GitHub profile!
-<br><br>
+<br>
 ---
 <div align="center">
 <a href="https://github.com/SnehalTanpure7">

@@ -18,7 +18,7 @@
 - 🌐 Web: **HTML5, CSS, JavaScript, Bootstrap**
 - 🗄️ Database: **SQLite, Oracle**
 - 🎨 Design Tools: **Figma, Canva, Gamma**
-- 📂 Projects: **Internship Allocation System, DigitalLedger, Java Calculator, My Portfolio**
+- 📂 Projects: **Internship Allocation System, DigitalLedger**
 - 🚀 Aspiring **Software Engineer**
 
 ---
@@ -40,12 +40,14 @@
 - **LinkedIn:** [linkedin.com/in/snehal-tanpure-41752a390](https://www.linkedin.com/in/snehal-tanpure-41752a390)
 - **Twitter:** [x.com/SnehalTanpure7](https://x.com/SnehalTanpure7)
 
-<br/><br/>
+<br/>
 
 ### 🌿 Dream • Develop • Innovate • Inspire
 
 *Thank you for visiting my GitHub profile!*
 <br><br>
+---
+
 <div align="center">
 <a href="https://github.com/SnehalTanpure7">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />

@@ -38,11 +38,11 @@
 - **LinkedIn:** [linkedin.com/in/snehal-tanpure-41752a390](https://www.linkedin.com/in/snehal-tanpure-41752a390)
 - **Twitter:** [x.com/SnehalTanpure7](https://x.com/SnehalTanpure7)
 
-<hr/>
+---
 
 ### 🌿 Dream • Develop • Innovate • Inspire
 
-####Thank you for visiting my GitHub profile!
+#### Thank you for visiting my GitHub profile!
 <br><br>
 ---
 
